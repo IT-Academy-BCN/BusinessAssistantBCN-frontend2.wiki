@@ -2,4 +2,4 @@
 
 ### [Wiki Castellano](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/)
 
-### [Wiki English](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/EN/Home.md)
+### [Wiki English](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Wiki-English)
