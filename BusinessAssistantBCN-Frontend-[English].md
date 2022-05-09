@@ -1,35 +1,35 @@
-BusinessAssistantBarcelona is a business assistant for entrepreneurs. It aims to facilitate decision-making for small and medium-sized entrepreneurs and provide support in carrying out a personalized market study by the same user within the city of Barcelona. In addition, it connects you with public sources of data that support your idea, such as grants, requirements, available funds and other information that allows you to channel your information to draw the broadest possible perspective and evaluate the viability of your project. The user can save all the information collected in a personal area, as well as download it in various formats for later evaluation.
-Finally, in a second phase, personalized professional advice will be needed to prepare a viability plan as an entrepreneur (accessible from the page).
+# BusinessAssistantBCN Frontend
 
-* [Functional aspects](#functionalaspects)
-   - [Navigation map option 'My Environment'](#mapamientorno)
-   - [User interface](#interface)
+BusinessAssistantBarcelona es un asistente de negocio para emprendedores. Pretende facilitar la toma de decisiones para pequeños y medianos emprendedores y dar soporte en la realización de un estudio de mercado personalizado por el mismo usuario dentro de la ciudad de Barcelona. Además, le conecta con fuentes públicas de datos que apoyen su idea, tales como subvenciones, requerimientos, fondos disponibles y otra información que le permita canalizar su información para dibujar una perspectiva lo más amplia posible y evaluar la viabilidad de su proyecto. El usuario puede guardar toda la información que recabe en un área personal, así como descargarla en diversos formatos para su evaluación posterior.
+Finalmente, en una segunda fase se necesitará asesoramiento profesional personalizado para elaborar un plan de viabilidad como emprendedor (accesible desde la página).
 
-* [Technical aspects](#technicalaspects)
-
-
-## <a name="functionalaspects">Functional aspects</a>
-
-The user can access two options from the home page:
-* My environment. It allows you to run searches by union and area to locate possible suppliers and potential competitors
-* VirtualAssistant. Initializes the data collection to provide relevant information to the user. Guide the wizard to help you make decisions prior to the development of a business plan
+* [Aspectos funcionales](#aspectosfuncionales)
+	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
+	- [Interfaz de usuario](#interfaz)
+* [Aspectos técnicos](#aspectostecnicos)
 
 
-### <a name="mapamientorno">Navigation map 'My Environment'</a>
+## <a name="aspectosfuncionales">Aspectos funcionales</a>
 
-![MyEnvironmentDiagram](images/map_navigation_myEnvironment.png)
+El usuario puede acceder a dos opciones desde la página de inicio:
+* Mi Entorno. Permite ejecutar búsquedas por gremio y zona para localizar posibles proveedores y potenciales competidores
+* VirtualAssistant. Inicializa la toma de datos para proveer información relevante para el usuario. Dirige el asistente para ayudarle en la toma de decisiones previas a la elaboración de un plan de negocio
 
-### <a name="interface">User interface</a>
+### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
-For a better understanding of the application flow, we include the FrontEnd flow in the article [User Interface](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario)
+![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
+
+### <a name="interfaz">Interfaz de usuario</a>
+
+Para mejor comprensión de flujo del aplicativo, incluimos el flujo de FrontEnd en el artículo [Interfaz de usuario](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario)
 
 
-## <a name="technicalaspects">Technical aspects</a>
+## <a name="aspectostecnicos">Aspectos técnicos</a>
 
-The backend of the application is built with the Spring Framework in a containerized environment with a multitude of microservices, whose responsibility we detail below:
+El backend del aplicativo está construido con Spring Framework en un entorno containerizado con multitud de microservicios, cuya responsabilidad detallamos a continuación:
 
-* **BusinessAssistant-login**. Contains JWT authentication mechanism
-* **BusinessAssistant-gencat**. Provides necessary information for the entrepreneur, based on the public APIs of https://analisi.transparenciacatalunya.cat/
-* **BusinessAssistant-opendata**. Provides information to find out data about the city environment based on the public API of https://opendata-ajuntament.barcelona.cat/data/es/dataset
-* **BusinessAssistant-mydata**. Hosts the user's private area
-* **BusinessAssistant-usermanagement**. Handles the management of profiles for access to the application and private areas
+* **BusinessAssistant-login**. Contiene mecanismo de autenticación mediante JWT
+* **BusinessAssistant-gencat**. Provee información necesaria para el emprendedor, basada en las API públicas de https://analisi.transparenciacatalunya.cat/
+* **BusinessAssistant-opendata**. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
+* **BusinessAssistant-mydata**. Alberga el área privada del usuario
+* **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
