@@ -1,7 +1,7 @@
 # BusinessAssistantBCN Frontend
 
-BusinessAssistantBarcelona és un assistent de negoci per a emprenedors. L'objectiu és facilitar la presa de decisions per a emprenedors petits i mitjans, donant suport a la realització d'un estudi de mercat dins de la ciutat de Barcelona. Aquest estudi serà adaptat i creat pel mateix usuari. A més a més, aquest aplicatiu connecta l'usuari/emprenedor amb fonts públiques de dades que poden donar suport a la idea empresarial, com per exemple, subvencions, requeriments, fons disponibles i altra informació que permet canalitzar la informació per a dibuixar una perspectiva el més àmplia possible, i avaluar la viablitat del projecte. L'usuari pot anar desant tota la informació que recull, dins l'àrea personal, així com descarregar-la en diversos formats per a la seva posterior avaluació.
-Finalment, en una segona fase, caldrà assesorament professional personalitzat, accesible des de la pàgina, per elaborar un pla de viabilitat com a emprenedor.
+BusinessAssistantBarcelona és un assistent de negoci per a emprenedors. L'objectiu és facilitar la presa de decisions per a emprenedors petits i mitjans, donant suport a la realització d'un estudi de mercat dins de la ciutat de Barcelona. Aquest estudi serà adaptat i creat pel mateix usuari. A més a més, aquest aplicatiu connecta l'usuari/emprenedor amb fonts públiques de dades que poden donar suport a la idea empresarial, com per exemple, subvencions, requeriments, fons disponibles i altra informació que permet canalitzar la informació per a dibuixar una perspectiva el més àmplia possible, i avaluar la viabilitat del projecte. L'usuari pot anar desant tota la informació que recull, dins l'àrea personal, així com descarregar-la en diversos formats per a la seva posterior avaluació.
+Finalment, en una segona fase, caldrà assessorament professional personalitzat, accessible des de la pàgina, per elaborar un pla de viabilitat com a emprenedor.
 
 * [Aspectes funcionals](#aspectosfuncionales)
 	- [Mapa de navegació opció 'El Meu Entorn'](#mapamientorno)
@@ -21,7 +21,7 @@ A la pàgina d'inici, l'usuari pot accedir a dues eines principals:
 
 ### <a name="interfaz">Interfície d'usuari</a>
 
-Per comprendre millor el flux de l'aplicatiu, incloem el flux de FrontEnd a l'article [Interfície d'usuari](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario)
+Per comprendre millor el flux de l'aplicatiu, incloem el flux de FrontEnd a l'article [Interfície d'usuari](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario).
 
 
 ## <a name="aspectostecnicos">Aspectes tècnics</a>
