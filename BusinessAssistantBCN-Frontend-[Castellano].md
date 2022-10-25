@@ -33,3 +33,6 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 * **BusinessAssistant-opendata**. Suministra información para conocer datos del entorno de la ciudad basada en la API pública de https://opendata-ajuntament.barcelona.cat/data/es/dataset
 * **BusinessAssistant-mydata**. Alberga el área privada del usuario
 * **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
+
+Los endpoints disponibles de backend son los descritos en el documento
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9858297/endpoints.xlsx)
