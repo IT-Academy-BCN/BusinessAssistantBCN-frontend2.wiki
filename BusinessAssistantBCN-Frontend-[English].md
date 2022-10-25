@@ -33,3 +33,6 @@ The backend of application is built with Spring Framework in an environment cont
 * **BusinessAssistant-opendata**. Supplies information to know environment data of the city based in public API of https://opendata-ajuntament.barcelona.cat/data/es/dataset
 * **BusinessAssistant-mydata**. Protect the user's private area
 * **BusinessAssistant-usermanagement**. Handles the management of profiles to access the application and private areas 
+
+You can see all endpoints available at document
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9858297/endpoints.xlsx)
