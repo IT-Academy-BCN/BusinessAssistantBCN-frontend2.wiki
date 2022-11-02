@@ -35,4 +35,4 @@ The backend of application is built with Spring Framework in an environment cont
 * **BusinessAssistant-usermanagement**. Handles the management of profiles to access the application and private areas 
 
 You can see all endpoints available at document
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9858297/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9919624/endpoints.xlsx)
