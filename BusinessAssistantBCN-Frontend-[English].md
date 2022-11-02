@@ -1,7 +1,7 @@
 # BusinessAssistantBCN Frontend
 
 BusinessAssistantBarcelona is a business assistant for entrepreneurs. Its objective is to facilitate decision-making for small and medium-sized entrepreneurs and give support in carrying out a personalized market study by the same user within the city of Barcelona. In addition, it connects you with public data sources that support your idea, such as grants, requirements, available funds and other information that allows you to channel your information to draw the broadest possible perspective and evaluate the viability of your project. The user can save all the information collected in a personal area, as well as download it in various formats for a later evaluation.
-Finaly, in a second phase a personalized professional assesment will be provided to help faciliate a plan of viability as an entrepreneur (accessible within the page).
+Finally, in a second phase a personalized professional assesment will be provided to help facilitate a plan of viability as an entrepreneur (accessible within the page).
 
 * [Functional aspects](#aspectosfuncionales)
 	- [Navigation map 'My envorinment'](#mapamientorno)
