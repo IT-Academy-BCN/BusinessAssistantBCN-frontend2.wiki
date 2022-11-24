@@ -4,6 +4,7 @@ BusinessAssistantBarcelona is a business assistant for entrepreneurs. Its object
 Finally, in a second phase a personalized professional assesment will be provided to help facilitate a plan of viability as an entrepreneur (accessible within the page).
 
 * [Functional aspects](#aspectosfuncionales)
+	- [Class hierarchy 'My envorinment'](#jerarquiaclases)
 	- [Navigation map 'My envorinment'](#mapamientorno)
 	- [User interface](#interfaz)
 * [Technical aspects](#aspectostecnicos)
