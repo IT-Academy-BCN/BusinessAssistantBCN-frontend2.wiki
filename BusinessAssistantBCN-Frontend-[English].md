@@ -15,6 +15,10 @@ The user can access two options from the home page:
 * My Environment. Allows you to complete searches by activities and zones to locate possible business providers and potential competitors
 * VirtualAssistant. Initiates data collections to provide relevant information for the user. The user directs and uses the assistant to help make decisions prior to the development of a business plan.
 
+### <a name="jerarquiaclases">Class hierarchy 'My envorinment'</a>
+
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
+
 ### <a name="mapamientorno">Navigation map 'My envorinment'</a>
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
