@@ -17,7 +17,7 @@ A la pàgina d'inici, l'usuari pot accedir a dues eines principals:
 
 ### <a name="mapamientorno">Mapa de navegació 'El meu Entorn'</a>
 
-![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
+![MyEnvironmentDiagram](images/jerarquia-clases.jpg)
 
 ### <a name="interfaz">Interfície d'usuari</a>
 
