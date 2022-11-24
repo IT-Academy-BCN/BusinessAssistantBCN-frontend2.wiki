@@ -23,7 +23,6 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 ### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
 ![MyEnvironmentDiagram](images/jerarquia-clases.jpg)
-![MyEnvironmentDiagram](images/jerarquia-clases.jpg)
 
 ### <a name="interfaz">Interfaz de usuario</a>
 
