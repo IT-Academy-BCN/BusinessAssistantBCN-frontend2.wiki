@@ -6,6 +6,7 @@ Finalment, en una segona fase, caldrà assessorament professional personalitzat,
 * [Aspectes funcionals](#aspectosfuncionales)
 	- [Mapa de navegació opció 'El Meu Entorn'](#mapamientorno)
 	- [Interfície d'usuari](#interfaz)
+        - [Interfície d'usuari](#interfaz)
 * [Aspectes tècnics](#aspectostecnicos)
 
 
