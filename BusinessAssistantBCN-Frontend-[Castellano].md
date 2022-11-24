@@ -18,7 +18,7 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### <a name="jerarquiaclases">Jerarquía de clases 'Mi Entorno'</a>
 
- [MyEnvironmentDiagram](images/jerarquia-clases.JPG)
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
 ### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
