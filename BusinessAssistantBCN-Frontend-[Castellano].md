@@ -18,11 +18,11 @@ El usuario puede acceder a dos opciones desde la página de inicio:
 
 ### <a name="jerarquiaclases">Jerarquía de clases 'Mi Entorno'</a>
 
-![MyEnvironmentDiagram](images/jerarquia-clases.jpg)
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
 ### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
-![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
+![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
 ### <a name="interfaz">Interfaz de usuario</a>
 
