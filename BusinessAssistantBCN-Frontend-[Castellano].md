@@ -6,6 +6,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 * [Aspectos funcionales](#aspectosfuncionales)
         - [Jerarquía de clases opción 'Mi Entorno'](#jerarquiaclases)
 	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
+- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
 	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
 
