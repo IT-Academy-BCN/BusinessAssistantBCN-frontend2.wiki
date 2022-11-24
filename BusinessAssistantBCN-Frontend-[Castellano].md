@@ -4,6 +4,7 @@ BusinessAssistantBarcelona es un asistente de negocio para emprendedores. Preten
 Finalmente, en una segunda fase se necesitará asesoramiento profesional personalizado para elaborar un plan de viabilidad como emprendedor (accesible desde la página).
 
 * [Aspectos funcionales](#aspectosfuncionales)
+        - [Jerarquía de clases opción 'Mi Entorno'](#jerarquiaclases)
 	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
 	- [Interfaz de usuario](#interfaz)
 * [Aspectos técnicos](#aspectostecnicos)
@@ -14,6 +15,10 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 El usuario puede acceder a dos opciones desde la página de inicio:
 * Mi Entorno. Permite ejecutar búsquedas por gremio y zona para localizar posibles proveedores y potenciales competidores
 * VirtualAssistant. Inicializa la toma de datos para proveer información relevante para el usuario. Dirige el asistente para ayudarle en la toma de decisiones previas a la elaboración de un plan de negocio
+
+### <a name="jerarquiaclases">Jerarquía de clases 'Mi Entorno'</a>
+
+![MyEnvironmentDiagram](images/jerarquia-clases.jpg)
 
 ### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
