@@ -15,7 +15,7 @@ A la pàgina d'inici, l'usuari pot accedir a dues eines principals:
 * El meu entorn. Permet executar cerques per gremi i per zona. Serveix tant per localitzar proveïdors com per identificar competidors potencials.
 * VirtualAssistant. Inicialitza la presa de dades per proveir informació rellevant per a l'usuari. L'objectiu és ajudar l'emprenedor amb la presa de decisions prèvies a l'elaboració del pla de negoci.
 
-### <a name="jerarquiaclases">Jerarquia de classes 'El meu Entorn'</a>
+### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
 
 ![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
