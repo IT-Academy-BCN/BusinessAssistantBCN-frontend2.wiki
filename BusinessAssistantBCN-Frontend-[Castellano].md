@@ -40,4 +40,4 @@ El backend del aplicativo está construido con Spring Framework en un entorno co
 * **BusinessAssistant-usermanagement**. Maneja la gestión de perfiles para el acceso al aplicativo y áreas privadas 
 
 Los endpoints disponibles de backend son los descritos en el documento
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/9926870/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10433337/endpoints.xlsx)
