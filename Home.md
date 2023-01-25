@@ -21,9 +21,6 @@ A la pàgina d'inici, l'usuari pot accedir a dues eines principals:
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
-### <a name="interfaz">Interfície d'usuari</a>
-
-Per comprendre millor el flux de l'aplicatiu, incloem el flux de FrontEnd a l'article [Interfície d'usuari](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario).
 
 
 ## <a name="aspectostecnicos">Aspectes tècnics</a>
