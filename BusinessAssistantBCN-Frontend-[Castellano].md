@@ -3,11 +3,12 @@
 BusinessAssistantBarcelona es un asistente de negocio para emprendedores. Pretende facilitar la toma de decisiones para pequeños y medianos emprendedores y dar soporte en la realización de un estudio de mercado personalizado por el mismo usuario dentro de la ciudad de Barcelona. Además, le conecta con fuentes públicas de datos que apoyen su idea, tales como subvenciones, requerimientos, fondos disponibles y otra información que le permita canalizar su información para dibujar una perspectiva lo más amplia posible y evaluar la viabilidad de su proyecto. El usuario puede guardar toda la información que recabe en un área personal, así como descargarla en diversos formatos para su evaluación posterior.
 Finalmente, en una segunda fase se necesitará asesoramiento profesional personalizado para elaborar un plan de viabilidad como emprendedor (accesible desde la página).
 
-* [Aspectos funcionales](#aspectosfuncionales)
-	- [Jerarquía de clases opción 'Mi Entorno'](#jerarquiaclases)
-	- [Mapa de navegación opción 'Mi Entorno'](#mapamientorno)
-	- [Interfaz de usuario](#interfaz)
-* [Aspectos técnicos](#aspectostecnicos)
+* [Aspectes funcionals](#aspectosfuncionales)
+	- [Mapa de navegació opció 'El Meu Entorn'](#mapamientorno)
+	- [Interfície d'usuari](#interfaz)
+
+* [Aspectes tècnics](#aspectostecnicos)
+	- [Jerarquía de clases 'El Meu Entorn'](#jerarquiaclases)
 
 
 ## <a name="aspectosfuncionales">Aspectos funcionales</a>
@@ -44,3 +45,8 @@ Los endpoints disponibles de backend son los descritos en el documento
 
 ### <a name="mecanismeautenticacio">Mecanismo de autenticación</a>
 ![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+
+
+### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
+
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
