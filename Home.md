@@ -7,6 +7,7 @@ Finalment, en una segona fase, caldrà assessorament professional personalitzat,
 	- [Mapa de navegació opció 'El Meu Entorn'](#mapamientorno)
 	- [Interfície d'usuari](#interfaz)
 * [Aspectes tècnics](#aspectostecnicos)
+        - [Jerarquía de clases 'El Meu Entorn'](#jerarquiaclases)
 
 
 ## <a name="aspectosfuncionales">Aspectes funcionals</a>
@@ -14,10 +15,6 @@ Finalment, en una segona fase, caldrà assessorament professional personalitzat,
 A la pàgina d'inici, l'usuari pot accedir a dues eines principals:
 * El meu entorn. Permet executar cerques per gremi i per zona. Serveix tant per localitzar proveïdors com per identificar competidors potencials.
 * VirtualAssistant. Inicialitza la presa de dades per proveir informació rellevant per a l'usuari. L'objectiu és ajudar l'emprenedor amb la presa de decisions prèvies a l'elaboració del pla de negoci.
-
-### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
-
-![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
 ### <a name="mapamientorno">Mapa de navegació 'El meu Entorn'</a>
 
@@ -41,4 +38,12 @@ El backend de l'aplicatiu està construït amb Spring Framework en un entorn con
 
 L'API conté els següents endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
+
+### <a name="mecanismeautenticacio">Mecanisme d'autenticació</a>
+![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+
+
+### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
+
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
