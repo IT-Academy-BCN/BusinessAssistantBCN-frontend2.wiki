@@ -43,6 +43,6 @@ Los endpoints disponibles de backend son los descritos en el documento
 ![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
 
 
-### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
+### <a name="jerarquiaclases">Jerarquia de classes 'Mi entorno'</a>
 
 ![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
