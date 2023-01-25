@@ -4,11 +4,11 @@ BusinessAssistantBarcelona is a business assistant for entrepreneurs. Its object
 Finally, in a second phase a personalized professional assesment will be provided to help facilitate a plan of viability as an entrepreneur (accessible within the page).
 
 * [Functional aspects](#aspectosfuncionales)
-	- [Class hierarchy 'My envorinment'](#jerarquiaclases)
-	- [Navigation map 'My envorinment'](#mapamientorno)
-	- [User interface](#interfaz)
-* [Technical aspects](#aspectostecnicos)
+	- [Navigation map 'My environment'](#mapamientorno)
 
+
+* [Technical aspects](#aspectostecnicos)
+	- [Class hierarchy 'My environment'](#jerarquiaclases)
 
 ## <a name="aspectosfuncionales">Functional aspects</a>
 
@@ -16,9 +16,6 @@ The user can access two options from the home page:
 * My Environment. Allows you to complete searches by activities and zones to locate possible business providers and potential competitors
 * VirtualAssistant. Initiates data collections to provide relevant information for the user. The user directs and uses the assistant to help make decisions prior to the development of a business plan.
 
-### <a name="jerarquiaclases">Class hierarchy 'My envorinment'</a>
-
-![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
 
 ### <a name="mapamientorno">Navigation map 'My envorinment'</a>
 
@@ -41,3 +38,10 @@ The backend of the application is built with Spring Framework in an environment 
 
 You can see all endpoints available at document
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
+
+### <a name="mecanismeautenticacio">Auth mechanism</a>
+![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+
+### <a name="jerarquiaclases">Class hierarchy 'My environment'</a>
+
+![MyEnvironmentDiagram](images/jerarquia-clases.JPG)
