@@ -22,11 +22,6 @@ The user can access two options from the home page:
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
 
-### <a name="interfaz">User interface</a>
-
-For a better understanding of application flow, we include the Frontend flow in the article  [User interface](/IT-Academy-BCN/BusinessAssistantBCN-frontend2/wiki/Interfaz-de-Usuario)
-
-
 ## <a name="aspectostecnicos">Technical aspects</a>
 
 The backend of the application is built with Spring Framework in an environment containerized with multiple microservices, whose responsibility we detail below:
