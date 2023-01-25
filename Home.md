@@ -8,7 +8,7 @@ Finalment, en una segona fase, caldrà assessorament professional personalitzat,
 	- [Interfície d'usuari](#interfaz)
 
 * [Aspectes tècnics](#aspectostecnicos)
-        - [Jerarquía de clases 'El Meu Entorn'](#jerarquiaclases)
+	- [Jerarquía de clases 'El Meu Entorn'](#jerarquiaclases)
 
 
 ## <a name="aspectosfuncionales">Aspectes funcionals</a>
