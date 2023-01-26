@@ -15,7 +15,9 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 
 El usuario puede acceder a dos opciones desde la página de inicio:
 * Mi Entorno. Permite ejecutar búsquedas por gremio y zona para localizar posibles proveedores y potenciales competidores
-* VirtualAssistant. Inicializa la toma de datos para proveer información relevante para el usuario. Dirige el asistente para ayudarle en la toma de decisiones previas a la elaboración de un plan de negocio
+* VirtualAssistant. Inicializa la toma de datos para proveer información relevante para el usuario. Dirige el asistente para ayudarle en la toma de decisiones previas a la elaboración de un plan de negocio. Véase la secuencia del Asistente en 
+[steps_BusinessAssistant.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-frontend2/files/10507521/steps_BusinessAssistant.xlsx)
+
 
 ### <a name="mapamientorno">Mapa de navegación 'Mi Entorno'</a>
 
