@@ -37,8 +37,9 @@ El backend de l'aplicatiu està construït amb Spring Framework en un entorn con
 L'API conté els següents endpoints:
 [endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
 
-### <a name="mecanismeautenticacio">Mecanisme d'autenticació</a>
-![secuencia_auth](https://user-images.githubusercontent.com/1706861/214552865-c0c133fa-32b1-4b98-a5d6-37342cbe03b7.png)
+### <a name="architecture">Arquitectura</a>
+
+![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
 
 
 ### <a name="jerarquiaclases">Jerarquia de classes 'El meu entorn'</a>
