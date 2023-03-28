@@ -9,6 +9,7 @@ Finalmente, en una segunda fase se necesitará asesoramiento profesional persona
 
 * [Aspectes tècnics](#aspectostecnicos)
 	- [Jerarquía de clases 'El Meu Entorn'](#jerarquiaclases)
+	- [Diagrama de flujo de Login desde acceso directo](#directlink)
 
 
 ## <a name="aspectosfuncionales">Aspectos funcionales</a>
@@ -40,6 +41,12 @@ Los endpoints disponibles de backend son los descritos en el documento
 ### <a name="architecture">Arquitectura</a>
 
 ![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
+
+
+### <a name="directlink"> </a>
+
+![MyEnvironmentDiagram](images/flowchart_login_direct_access.png)
+
 
 ### <a name="jerarquiaclases">Jerarquia de classes 'Mi entorno'</a>
 
