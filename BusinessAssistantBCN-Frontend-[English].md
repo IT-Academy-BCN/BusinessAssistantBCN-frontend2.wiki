@@ -27,7 +27,7 @@ The user can access two options from the home page:
 
 ### <a name="directlink">Login flowchart from direct access link</a>
 
-![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
+![MyEnvironmentDiagram](images/flowchart_login_direct_access.png)
 
 
 ## <a name="aspectostecnicos">Technical aspects</a>
