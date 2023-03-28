@@ -20,14 +20,9 @@ The user can access two options from the home page:
 * VirtualAssistant. Initiates data collections to provide relevant information for the user. The user directs and uses the assistant to help make decisions prior to the development of a business plan.
 
 
-### <a name="mapamientorno">Navigation map 'My envorinment'</a>
+### <a name="mapamientorno">Navigation map 'My environment'</a>
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
-
-
-### <a name="directlink"> </a>
-
-![MyEnvironmentDiagram](images/flowchart_login_direct_access.png)
 
 
 ## <a name="aspectostecnicos">Technical aspects</a>
@@ -46,6 +41,11 @@ You can see all endpoints available at document
 ### <a name="architecture">Architecture</a>
 
 ![architecture](https://user-images.githubusercontent.com/1706861/223979142-bcc84e8f-ee6a-49e5-b06e-d14bd089c0da.png)
+
+### <a name="directlink"> </a>
+
+![MyEnvironmentDiagram](images/flowchart_login_direct_access.png)
+
 
 ### <a name="jerarquiaclases">Class hierarchy 'My environment'</a>
 
