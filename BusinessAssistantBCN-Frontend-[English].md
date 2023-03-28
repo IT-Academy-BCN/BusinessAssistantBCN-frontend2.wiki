@@ -5,6 +5,8 @@ Finally, in a second phase a personalized professional assesment will be provide
 
 * [Functional aspects](#aspectosfuncionales)
 	- [Navigation map 'My environment'](#mapamientorno)
+        - [Login Flowchart From Direct Link](#directlink)
+
 
 
 * [Technical aspects](#aspectostecnicos)
@@ -21,6 +23,12 @@ The user can access two options from the home page:
 ### <a name="mapamientorno">Navigation map 'My envorinment'</a>
 
 ![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
+
+
+### <a name="directlink">Login flowchart from direct access link</a>
+
+![MyEnvironmentDiagram](images/mapa_navegacion_miEntorno.png)
+
 
 ## <a name="aspectostecnicos">Technical aspects</a>
 
