@@ -35,7 +35,7 @@ El backend de l'aplicatiu està construït amb Spring Framework en un entorn con
 
 
 L'API conté els següents endpoints:
-[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/10434243/endpoints.xlsx)
+[endpoints.xlsx](https://github.com/IT-Academy-BCN/BusinessAssistantBCN-backend/files/11199261/endpoints.xlsx)
 
 ### <a name="architecture">Arquitectura</a>
 
